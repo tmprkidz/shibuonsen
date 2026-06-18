@@ -1,0 +1,499 @@
+<!doctype html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>信州渋温泉</title>
+<link rel="stylesheet" type="text/css" href="reset.css">
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="stylesheet" href="responsive.css" media="screen and (max-width:750px)">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="css/8-1-2.css">
+</head>
+
+<body>
+	<button class="sp-menu-toggle" aria-label="メニュー"></button>
+	<div id="hotel">
+	<header class="header2">
+		<div class="logo2">
+			<a href="index.html"><img src="img/pc/smalllogo.png" alt="渋温泉"></a>
+			<h1>さぁ、<br class="sp-only">どこに泊まろう。</h1>
+			<p>渋温泉の温泉宿は31軒<br>中には江戸時代から続く老舗旅館も。<br>この1300年の歴史をどの宿で過ごしますか</p>
+		</div><!-- logo2 -->
+		<nav class="mainNav">
+			<ul>
+				<li><a href="hotel.html"><img src="img/pc/Nav01.png" alt=""></a></li>
+				<li><a href="store.html"><img src="img/pc/Nav02.png" alt=""></a></li>
+				<li><a href="play.html"><img src="img/pc/Nav03.png" alt=""></a></li>
+				<li><a href="map.html"><img src="img/pc/Nav04.png" alt=""></a></li>
+			</ul>
+		</nav><!-- mainNav -->
+		<nav class="pankuzu">
+		  <ul>
+		    <li><a href="index.html">ホーム&nbsp;》&nbsp;</a></li>
+		    <li>温泉宿一覧</li>
+		  </ul>
+		</nav><!-- pankuzu -->
+	</header>
+	<main>
+		<div class="subtext">
+				<p>各お部屋にある外湯の鍵を使って<br>外湯をご利用いただけます。<br>宿泊者専用の浴衣と下駄で<br>外湯巡りと温泉街を散策できます。</p>
+			<div class="hotelmap">
+				<h2>地図で探す</h2>
+				<img src="img/pc/hotel_map.png" usemap="#ImageMap" alt="宿一覧地図" />
+			<map name="ImageMap">
+			  <area shape="rect" coords="239,336,259,355" href="#taki" alt="" />
+			  <area shape="rect" coords="271,337,291,356" href="#dai" alt="" />
+			  <area shape="rect" coords="359,335,381,356" href="#shibu" alt="" />
+			  <area shape="rect" coords="256,234,276,254" href="#oza" alt="" />
+			  <area shape="rect" coords="340,217,360,237" href="#maru" alt="" />
+			  <area shape="rect" coords="365,208,385,229" href="#saka" alt="" />
+			  <area shape="rect" coords="457,212,476,232" href="#tabi" alt="" />
+			  <area shape="rect" coords="499,278,521,297" href="#you" alt="" />
+			  <area shape="rect" coords="514,199,534,219" href="#ika" alt="" />
+			  <area shape="rect" coords="542,185,563,205" href="#koku" alt="" />
+			  <area shape="rect" coords="559,335,579,356" href="#kado" alt="" />
+			  <area shape="rect" coords="585,233,606,255" href="#hishi" alt="" />
+			  <area shape="rect" coords="549,135,569,155" href="#kana" alt="" />
+			  <area shape="rect" coords="640,161,661,180" href="#yumo" alt="" />
+			  <area shape="rect" coords="634,126,654,146" href="#iti" alt="" />
+			  <area shape="rect" coords="667,164,687,182" href="#matsu" alt="" />
+			  <area shape="rect" coords="725,203,744,222" href="#tsuba" alt="" />
+			  <area shape="rect" coords="752,203,771,222" href="#shiro" alt="" />
+			  <area shape="rect" coords="757,167,776,186" href="#yama" alt="" />
+			  <area shape="rect" coords="782,203,803,222" href="#kame" alt="" />
+			  <area shape="rect" coords="813,202,833,222" href="#waka" alt="" />
+			  <area shape="rect" coords="806,280,826,299" href="#tama" alt="" />
+			  <area shape="rect" coords="836,280,856,298" href="#kane" alt="" />
+			  <area shape="rect" coords="861,203,880,222" href="#shin" alt="" />
+			  <area shape="rect" coords="880,239,900,258" href="#yoro" alt="" />
+			  <area shape="rect" coords="904,204,923,224" href="#tan" alt="" />
+			  <area shape="rect" coords="936,275,955,295" href="#masa" alt="" />
+			</map>
+			</div><!-- hotelmap -->
+			</div><!-- contentbox1 -->
+					<div class="filter2">
+					<h2>条件でさがす</h2>
+					<div class="filter">
+        <span class="filter-option" data-filter="mealPlan">食事付きプランあり</span>
+        <span class="filter-option" data-filter="stay">素泊まり</span>
+        <span class="filter-option" data-filter="roten">露天風呂</span>
+        <span class="filter-option" data-filter="lowPrice">〜10,000円</span>
+        <span class="filter-option" data-filter="largeRoom">大部屋（５人以上）</span>
+        <span class="filter-option" data-filter="parking">駐車場あり</span>
+        <span class="filter-option" data-filter="front">24時間フロント</span>
+        <span class="filter-option" data-filter="bathRoom">専用バスルーム</span>
+    </div><!-- filter -->
+    <button id="searchButton">検索する</button>
+    <button id="clearButton">条件をクリア</button>
+			    </div><!-- filter2 -->
+
+					<div class="hotelscontainer">
+
+
+					<div class="hotel mealPlan roten lowPrice" id="taki">
+						<span class="hotel-number">1</span>
+						<img src="img/pc/takimoto.png">
+						<div class="hoteltext">
+						<h3>御宿&nbsp;多喜本</h3>
+				        <a href="http://oyado-takimoto.com/" target="_blank">公式HPへ</a>
+				        <p>TEL.0269-33-3235</p>
+				        </div>
+				    </div>
+				    <div class="hotel mealPlan roten lowPrice" id="dai">
+				    	<span class="hotel-number">2</span>
+				    	<img src="img/pc/daiimaruya.png">
+				    	<div class="hoteltext">
+				        <h3>大丸屋</h3>
+				        <a href="http://www.shibu-daimaruya.com/" target="_blank">公式HPへ</a>
+				        <p>TEL.0269-33-3261</p>
+				    	</div>
+				    </div>
+				    <div class="hotel largeRoom lowPrice" id="shibu">
+				    	<span class="hotel-number">3</span>
+				    	<img src="img/pc/shibuhotel.png">
+				    	<div class="hoteltext">
+				        <h3>渋ホテル</h3>
+				        <a href="https://www.shibuhotel.com/" target="_blank">公式HPへ</a>
+				        <p>TEL.0269-33-2551</p>
+				    	</div>
+				    </div>
+				    <div class="hotel mealPlan bathroom roten parking" id="oza">
+				    	<span class="hotel-number">4</span>
+				    	<img src="img/pc/ozawaya.png">
+				    	<div class="hoteltext">
+				        <h3>御宿&nbsp;小澤屋</h3>
+				        <a href="http://ozawaya.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3575</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan lowPrice parking" id="maru">
+				    	<span class="hotel-number">5</span>
+				    	<img src="img/pc/maruzen.png">
+				    	<div class="hoteltext">
+				        <h3>丸善旅館</h3>
+				        <a href="https://maruzen.moo.jp/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3535</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan bathRoom roten parking lowPrice front" id="saka">
+				    	<span class="hotel-number">6</span>
+				    	<img src="img/pc/sakaeya.png">
+				    	<div class="hoteltext">
+				        <h3>春蘭の宿<br>さかえや</h3>
+				        <a href="https://e-sakaeya.jp/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2531</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan  parking lowPrice" id="tabi">
+				    	<span class="hotel-number">7</span>
+				    	<img src="img/pc/hatsunoyu.png">
+				    	<div class="hoteltext">
+				        <h3>旅の湯<br>初の湯</h3>
+				        <a href="https://hatunoyu.jp/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-32595</p>
+				    </div>
+				    </div>
+				    <div class="hotel stay lowPrice roten parking" id="you">
+				    	<span class="hotel-number">8</span>
+				    	<img src="img/pc/youdaya.png">
+				    	<div class="hoteltext">
+				        <h3>養田屋旅館</h3>
+				        <a href="https://www.jalan.net/yad366451/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2236</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan bathRoom parking lowPrice" id="ika">
+				    	<span class="hotel-number">9</span>
+				    	<img src="img/pc/ikariya.png">
+				    	<div class="hoteltext">
+				        <h3>いかり屋旅館</h3>
+				        <a href="https://shibu-ikariya.jimdofree.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3168</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan roten parking stay bathRoom front" id="koku">
+				    	<span class="hotel-number">10</span>
+				    	<img src="img/pc/kokuya.png">
+				    	<div class="hoteltext">
+				        <h3>古久屋</h3>
+				        <a href="https://www.ichizaemon.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2511</p>
+				    </div>
+				    </div>
+				    <div class="hotel stay bathRoom" id="kado">
+				    	<span class="hotel-number">11</span>
+				    	<img src="img/pc/kadoya.png">
+				    	<div class="hoteltext">
+				        <h3>癒しの湯<br>かどや</h3>
+				        <a href="https://yadoroku.jp/kadoya/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3221</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan stay roten" id="hishi">
+				    	<span class="hotel-number">12</span>
+				    	<img src="img/pc/torazo.png">
+				    	<div class="hoteltext">
+				        <h3>棲鳳館<br>ひしや寅蔵</h3>
+				        <a href="https://torazo.net/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2105</p>
+				    </div>
+				    </div>
+				    <div class="hotel bathroom roten parking stay largeRoom front" id="kana">
+				    	<span class="hotel-number">13</span>
+				    	<img src="img/pc/kanaguya.png">
+				    	<div class="hoteltext">
+				        <h3>歴史の宿<br>金具屋</h3>
+				        <a href="http://www.kanaguya.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3131</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan bathRoom roten parking stay" id="yumo">
+				    	<span class="hotel-number">14</span>
+				    	<img src="img/pc/yumotoryokan.png">
+				    	<div class="hoteltext">
+				        <h3>湯本旅館</h3>
+				        <a href="https://www.sibu-yumoto.jp/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2181</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan roten parking" id="iti">
+				    	<span class="hotel-number">15</span>
+				    	<img src="img/pc/katei.png">
+				    	<div class="hoteltext">
+				        <h3>一乃湯 果亭</h3>
+				        <a href="https://shibu-katei.jp/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2101</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan parking lowPrice stay" id="matsu">
+				    	<span class="hotel-number">16</span>
+				    	<img src="img/pc/matsuya.png">
+				    	<div class="hoteltext">
+				        <h3>洗心館 松屋</h3>
+				        <a href="https://eihachi.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3181</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan parking stay" id="tsuba">
+				    	<span class="hotel-number">17</span>
+				    	<img src="img/pc/tsubataya.png">
+				    	<div class="hoteltext">
+				        <h3>旧真田軍本陣<br>つばたや</h3>
+				        <a href="https://www.mountaintrad.co.jp/~tsubataya/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2165</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan parking" id="shiro">
+				    	<span class="hotel-number">18</span>
+				    	<img src="img/pc/shiroganeya.png">
+				    	<div class="hoteltext">
+				        <h3>白銀屋</h3>
+				        <a href="https://shirokaneya.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3225</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan bathRoom roten parking lowPrice largeRoom" id="yama">
+				    	<span class="hotel-number">19</span>
+				    	<img src="img/pc/yamaitiya.png">
+				    	<div class="hoteltext">
+				        <h3>月見の湯<br>山一屋</h3>
+				        <a href="https://www.tukimi.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3323</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan stay roten parking lowPrice" id="kame">
+				    	<span class="hotel-number">20</span>
+				    	<img src="img/pc/kameya.png">
+				    	<div class="hoteltext">
+				        <h3>かめや</h3>
+				        <a href="https://www.shibu-kameya.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3585</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan parking lowPrice bathRoom" id="waka">
+				    	<span class="hotel-number">21</span>
+				    	<img src="img/pc/wakakiya.png">
+				    	<div class="hoteltext">
+				        <h3>若木屋</h3>
+				        <a href="https://www.wakakiya.burari.biz/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2817</p>
+				    </div>
+				    </div>
+				    <div class="hotel stay lowPrice parking largeRoom" id="tama">
+				    	<span class="hotel-number">22</span>
+				    	<img src="img/pc/tamakyu.png">
+				    	<div class="hoteltext">
+				        <h3>玉久旅館</h3>
+				        <a href="https://tamakyu.net/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3591</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan parking bathRoom" id="kane">
+				    	<span class="hotel-number">23</span>
+				    	<img src="img/pc/kaneki.png">
+				    	<div class="hoteltext">
+				        <h3>金喜ホテル</h3>
+				        <a href="http://shibu-kaneki.net/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3575</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan roten largeRoom" id="shin">
+				    	<span class="hotel-number">24</span>
+				    	<img src="img/pc/shinei.png">
+				    	<div class="hoteltext">
+				        <h3>新栄館</h3>
+				        <a href="https://shinshu-shineikan.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2647</p>
+				    </div>
+				    </div>
+				    <div class="hotel parking stay lowPrice" id="yoro">
+				    	<span class="hotel-number">25</span>
+				    	<img src="img/pc/yoroduya.png">
+				    	<div class="hoteltext">
+				        <h3>よろづや旅館</h3>
+				        <a href="https://travel.rakuten.co.jp/HOTEL/15981/15981.html" target="_blank">楽天トラベル<br>公式サイトへ</a>
+				        <p>TEL.0269-33-3037</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan roten parking" id="tan">
+				    	<span class="hotel-number">26</span>
+				    	<img src="img/pc/suminoyu.png">
+				    	<div class="hoteltext">
+				        <h3>御宿炭乃湯</h3>
+				        <a href="https://www.suminoyu.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-3128</p>
+				    </div>
+				    </div>
+				    <div class="hotel mealPlan lowPrice largeRoom parking" id="masa">
+				    	<span class="hotel-number">27</span>
+				    	<img src="img/pc/masaki.png">
+				    	<div class="hoteltext">
+				        <h3>政喜旅館</h3>
+				        <a href="http://onyado-masaki.com/" target="_blank">公式ＨＰへ</a>
+				        <p>TEL.0269-33-2732</p>
+				    </div>
+				    </div>
+				</div><!-- hotels-container -->
+
+	</main>
+	<footer>
+		<small>&copy;2025shibuonsen</small>
+	</footer>
+	<p id="page-top"><a href="#"><img src="img/pc/topreturnBotan.png" alt="トップへ戻る"></a></p>
+	<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+<!--自作のJS-->
+	<script src="js/8-1-2.js"></script>
+<script src="js/sp-menu.js"></script>
+</div><!-- hotel -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const filterOptions = document.querySelectorAll(".filter-option");
+    const hotels = document.querySelectorAll(".hotel");
+    const searchButton = document.getElementById("searchButton");
+    const clearButton = document.getElementById("clearButton");
+    const mapAreas = document.querySelectorAll('map[name="ImageMap"] area');
+
+    // 地図の番号をクリックしたら対応するホテルまでスクロールして目立たせる
+    mapAreas.forEach(area => {
+        area.addEventListener("click", function (e) {
+            e.preventDefault();
+
+            const targetId = this.getAttribute("href").slice(1);
+            const targetHotel = document.getElementById(targetId);
+            if (!targetHotel) return;
+
+            // 選択中のホテルの枠を赤くする（他のホテルの赤枠は解除）
+            hotels.forEach(hotel => hotel.classList.remove("selected"));
+            targetHotel.classList.add("selected");
+
+            const playHighlight = () => {
+                targetHotel.classList.remove("highlight");
+                void targetHotel.offsetWidth; // アニメーションを再実行させる
+                targetHotel.classList.add("highlight");
+                setTimeout(() => {
+                    targetHotel.classList.remove("highlight");
+                }, 600);
+            };
+
+            const startY = window.scrollY;
+            targetHotel.scrollIntoView({ behavior: "smooth", block: "center" });
+
+            // スクロールが「動き出してから」「止まる」までを監視する
+            let started = false;
+            let lastY = startY;
+            let stillCount = 0;
+            let waitFrames = 0;
+            const checkScrollEnd = () => {
+                const currentY = window.scrollY;
+
+                if (!started) {
+                    if (currentY !== startY) {
+                        started = true;
+                        lastY = currentY;
+                    } else if (++waitFrames > 30) {
+                        // 30フレーム経ってもスクロールが始まらない＝移動不要
+                        playHighlight();
+                        return;
+                    }
+                    requestAnimationFrame(checkScrollEnd);
+                    return;
+                }
+
+                if (currentY === lastY) {
+                    stillCount++;
+                    if (stillCount > 4) {
+                        playHighlight();
+                        return;
+                    }
+                } else {
+                    stillCount = 0;
+                    lastY = currentY;
+                }
+                requestAnimationFrame(checkScrollEnd);
+            };
+            requestAnimationFrame(checkScrollEnd);
+        });
+    });
+
+    // フィルターオプションをクリックしたとき
+    filterOptions.forEach(option => {
+        option.addEventListener("click", function () {
+            option.classList.toggle("selected");
+        });
+    });
+
+    // 検索ボタンをクリックしたとき
+    searchButton.addEventListener("click", function () {
+        // 選択されたカテゴリを取得
+        let selectedCategories = Array.from(document.querySelectorAll(".filter-option.selected"))
+                                      .map(option => option.getAttribute("data-filter"));
+
+        // 各ホテルに対してフィルタリング処理
+        hotels.forEach(hotel => {
+            let hotelCategories = Array.from(hotel.classList);
+
+            // チェックされているカテゴリが1つもない場合、全てのホテルを表示
+            if (selectedCategories.length === 0) {
+                hotel.style.opacity = "1"; // 不透明度を戻す
+                hotel.style.visibility = "visible"; // 可視に戻す
+                hotel.style.position = "relative"; // レイアウトを崩さないようにする
+                hotel.style.zIndex = "1"; // レイアウト順序を保持
+                return;
+            }
+
+            // 選択されたカテゴリがすべてホテルに含まれているか判定
+            let match = selectedCategories.every(category => hotelCategories.includes(category));
+
+            // 一致する場合は表示、しない場合は非表示
+            if (match) {
+                hotel.style.opacity = "1"; // 不透明度を戻す
+                hotel.style.visibility = "visible"; // 可視に戻す
+                hotel.style.position = "relative"; // レイアウトを崩さないようにする
+                hotel.style.zIndex = "1"; // レイアウト順序を保持
+            } else {
+                hotel.style.opacity = "0"; // 非表示にするため透明にする
+                hotel.style.visibility = "hidden"; // 非表示にする
+                hotel.style.position = "absolute"; // レイアウト外に持っていく
+                hotel.style.zIndex = "-1"; // 背面に移動
+            }
+        });
+    });
+
+    // 「条件をクリア」ボタンをクリックしたとき
+    clearButton.addEventListener("click", function () {
+        // フィルターオプションの選択を解除
+        filterOptions.forEach(option => {
+            option.classList.remove("selected");
+        });
+
+        // すべてのホテルを表示
+        hotels.forEach(hotel => {
+            hotel.style.opacity = "1"; // 不透明度を戻す
+            hotel.style.visibility = "visible"; // 可視に戻す
+            hotel.style.position = "relative"; // レイアウトを崩さないようにする
+            hotel.style.zIndex = "1"; // レイアウト順序を保持
+        });
+    });
+
+    // 初期状態で全てのホテルを表示
+    function showAllHotels() {
+        hotels.forEach(hotel => {
+            hotel.style.opacity = "1"; // 不透明度を戻す
+            hotel.style.visibility = "visible"; // 可視に戻す
+            hotel.style.position = "relative"; // レイアウトを崩さないようにする
+            hotel.style.zIndex = "1"; // レイアウト順序を保持
+        });
+    }
+
+    showAllHotels(); // 初期表示
+});
+
+</script>
+
+</body>
+
+</html>

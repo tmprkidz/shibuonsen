@@ -1,0 +1,263 @@
+<!doctype html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>信州渋温泉</title>
+<link rel="stylesheet" href="reset.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css" media="screen and (max-width:750px)">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/8-1-2.css">
+</head>
+
+<body>
+	<button class="sp-menu-toggle" aria-label="メニュー"></button>
+	<div id="store">
+	<header class="header2">
+		<div class="logo2">
+			<a href="index.html"><img src="img/pc/smalllogo.png" alt="渋温泉"></a>
+			<h1>さぁ、<br class="sp-only">何をたべよう。</h1>
+			<p>渋温泉郷には老舗の料理店から<br>ちょっと一息できるカフェ、<br class="sp-only">おしゃれなバーが<br>軒並み店を構えています。</p>
+		</div><!-- logo2 -->
+		<nav class="mainNav">
+			<ul>
+				<li><a href="hotel.html"><img src="img/pc/Nav01.png" alt=""></a></li>
+				<li><a href="store.html"><img src="img/pc/Nav02.png" alt=""></a></li>
+				<li><a href="play.html"><img src="img/pc/Nav03.png" alt=""></a></li>
+				<li><a href="map.html"><img src="img/pc/Nav04.png" alt=""></a></li>
+			</ul>
+		</nav><!-- mainNav -->
+		<nav class="pankuzu">
+		  <ul>
+		    <li><a href="index.html">ホーム&nbsp;》&nbsp;</a></li>
+		    <li>周辺のお店</li>
+		  </ul>
+		</nav><!-- pankuzu -->
+	</header>
+	<main>
+		<div class="subtext">
+				<p>温泉宿や民宿の食事はもちろん温泉街内には<br>信州牛や野菜を使った郷土料理を提供する<br class="sp-only">レストランもあり<br class="pc-only">心温まる食事が楽しめます。<br>どこもアットホームな雰囲気で旅行の疲れを癒してくれます。</p>
+			<div class="hotelmap">
+				<h2>地図で探す</h2>
+				<img src="img/pc/store_mapimg.png" usemap="#ImageMap" alt="お店一覧地図" />
+			<map name="ImageMap">
+			  
+			</map>
+			</div><!-- hotelmap -->
+		</div><!-- subtext -->
+		<div class="filter2">
+					<h2>条件でさがす</h2>
+			<div class="filter">
+			    <span class="filter-option" data-filter="restaurant">レストラン</span>
+			    <span class="filter-option" data-filter="cafe">カフェ・喫茶店</span>
+			    <span class="filter-option" data-filter="bar">バー・スナック</span>
+			    <span class="filter-option" data-filter="omiyage">お土産・売店</span>
+			    </div><!--filter -->
+
+			    <button id="searchButton">検索する</button>
+			    <button id="clearButton">条件をクリア</button>
+		</div><!--filter2-->
+
+
+
+					<div class="storecontainer">
+						<div class="store cafe" id="waka">
+						<img src="img/pc/local_cafe.png">
+						<div class="textbox">
+					<h3>お土産とジェラートカフェ<br>若松屋</h3>
+				        <p>TEL.0269-33-3305</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store cafe" id="koisiya">
+				    	<img src="img/pc/local_cafe.png">
+						<div class="textbox">
+					<h3>小石屋旅館<br>カフェ・レストラン若松屋</h3>
+				        <p>TEL.0269-38-0311</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store restaurant" id="gonki">
+				    	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>gonki</h3>
+				        <p>TEL.0269-38-0246</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store restaurant" id="tokuaji">
+				    	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>ラーメン&nbsp;徳味</h3>
+				        <p>TEL.090-3564-1252</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store restaurant" id="storeshibu">
+				    	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>居酒屋&nbsp;しぶ</h3>
+				        <p>TEL.090-6516-5385</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store bar" id="senryo">
+				    	<img src="img/pc/local_bar.png">
+						<div class="textbox">
+					<h3>スナック&nbsp;せんりょう</h3>
+				        <p>TEL.0269-33-0009</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store omiyage" id="toyotaya">
+				    	<img src="img/pc/storefront.png">
+						<div class="textbox">
+					<h3>お土産処<br>豊田屋</h3>
+				        <p>TEL.0269-33-2619</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store restaurant" id="tamagawa">
+				    	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>手打ち蕎麦うどん<br>玉川本店</h3>
+				        <p>TEL.0269-33-2252</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store restaurant" id="yariya">
+				    	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>そば処&nbsp;やり屋</h3>
+				        <p>TEL.0269-33-2619</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store restaurant" id="kanashin">
+				    	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>海鮮和食&nbsp;金新</h3>
+				        <p>TEL.0269-33-3565</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store omiyage" id="matsumoto">
+				    	<img src="img/pc/storefront.png">
+						<div class="textbox">
+					<h3>松本製菓</h3>
+				        <p>TEL.0269-33-2342</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store cafe" id="shinanoro">
+				    	<img src="img/pc/local_cafe.png">
+						<div class="textbox">
+					<h3>信濃路</h3>
+				        <p>TEL.0269-33-2746</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store omiyage" id="nishiyama">
+				    	<img src="img/pc/storefront.png">
+						<div class="textbox">
+					<h3>西山製菓店</h3>
+				        <p>TEL.0269-33-3824</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store restaurant" id="tyokkun">
+				    	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>居酒屋&nbsp;ちょっくん</h3>
+				        <p>TEL.090-9666-2846</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store omiyage" id="komatsuya">
+				    	<img src="img/pc/storefront.png">
+						<div class="textbox">
+					<h3>小松屋商店</h3>
+				        <p>TEL.0269-33-3255</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store omiyage" id="aizuya">
+				    	<img src="img/pc/storefront.png">
+						<div class="textbox">
+					<h3>会津屋</h3>
+				        <p>TEL.0269-33-2353</p>
+				    	</div><!-- textbox -->
+				    </div>
+				    <div class="store restaurant" id="motoya">
+				    	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>焼き鳥&nbsp;もとや</h3>
+				        <p>TEL.0269-33-3255</p>
+				    	</div><!-- textbox -->
+				    </div>
+				     <div class="store bar" id="tarukasu">
+				     	<img src="img/pc/local_bar.png">
+						<div class="textbox">
+					<h3>カラオケスナック<br>タルカス</h3>
+				        <p>TEL.0269-33-1939</p>
+				    	</div><!-- textbox -->
+				    </div>
+				     <div class="store restaurant" id="karankoron">
+				     	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>酒処&nbsp;からんころん</h3>
+				        <p>TEL.0269-33-8575</p>
+				    	</div><!-- textbox -->
+				    </div>
+				     <div class="store restaurant" id="kousushi">
+				     	<img src="img/pc/fork_spoon.png">
+						<div class="textbox">
+					<h3>幸鮨</h3>
+				        <p>TEL.0269-33-2234</p>
+				    	</div><!-- textbox -->
+				    </div>
+				</div><!-- storecontainer -->
+			
+	</main>
+	<footer>
+		<small>&copy;2025shibuonsen</small>
+	</footer>
+	</div><!--store  -->
+	<p id="page-top"><a href="#"><img src="img/pc/topreturnBotan.png" alt="トップへ戻る"></a></p>
+	<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+<!--自作のJS-->
+	<script src="js/8-1-2.js"></script>
+<script src="js/sp-menu.js"></script>
+<script>
+   document.addEventListener("DOMContentLoaded", function () {
+    const filterOptions = document.querySelectorAll(".filter-option");
+    const stores = document.querySelectorAll(".store");
+    const searchButton = document.getElementById("searchButton"); 
+    const clearButton = document.getElementById("clearButton");
+
+    filterOptions.forEach(option => {
+        option.addEventListener("click", function () {
+            option.classList.toggle("selected");
+        });
+    });
+
+    searchButton.addEventListener("click", function () {
+        let selectedCategories = Array.from(document.querySelectorAll(".filter-option.selected"))
+                                      .map(option => option.getAttribute("data-filter"));
+
+        stores.forEach(store => {
+            let storeCategories = Array.from(store.classList);
+
+            if (selectedCategories.length === 0) {
+                store.style.display = "block";
+                return;
+            }
+
+            let match = selectedCategories.some(category => storeCategories.includes(category));
+            store.style.display = match ? "flex" : "none";
+        });
+    });
+
+    clearButton.addEventListener("click", function () {
+        filterOptions.forEach(option => {
+            option.classList.remove("selected");
+        });
+        stores.forEach(store => {
+            store.style.display = "flex";
+        });
+    });
+});
+
+</script>
+</body>
+
+</html>

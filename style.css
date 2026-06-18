@@ -1,0 +1,864 @@
+@charset "UTF-8";
+
+
+body{
+	width: 1280px;
+	margin: 0 auto;
+	background-color: #fff;
+}
+#content1{
+	background-color: #fff;
+	padding: 0 0 80px 0;
+}
+.header1{
+	background-image: url(img/pc/home_slide1.png);
+	width: 1280px;
+	height: 790px;
+}
+.logo img{
+	display: block;
+	margin: 0 auto;
+}
+.logo p,.logo2 p{
+	text-align: center;
+	color: #fff;
+	font-family: "Noto Sans JP", serif;
+	text-shadow: 0 0 6px #000;
+	letter-spacing: 0.01em;
+	font-size: 25px;
+}
+.logo{
+	padding: 180px 0 0 0;
+}
+nav ul{
+	display: flex;
+	margin: 220px 0 0 0;
+}
+.sp-menu-toggle{
+	display: none;
+}
+br.pc-only{ display: inline; }
+br.sp-only{ display: none; }
+
+.contents1-1{
+	display: flex; 
+}
+.contents1-1 img{
+	display: block;
+	margin: 40px 0 0 40px;
+}
+.contentbox1{
+	flex: none;
+	margin: auto;
+}
+.contentbox1 h1{
+	font-size: 48px;
+	margin: 0 0 35px 20px;
+	font-family: "Noto Serif JP", serif;
+	font-weight: 400;
+}
+.contentbox1 p{
+	font-size: 18px;
+	line-height: 1.8em;
+	letter-spacing: 0.1em;
+	font-family: "Noto Sans JP", serif;
+}
+.contents1-2 h2{
+	font-size: 40px;
+	font-family: "Noto Serif JP", serif;
+	font-weight: 400;
+	background-image: url(img/pc/kyutomegurinotuite_background.png);
+	background-repeat: no-repeat;
+	width: 372px;
+	height: 82px;
+	margin: 50px 0 10px 100px;
+	padding: 20px 0 0 30px;			
+}
+.contents1-2 p{
+	font-size: 18px;
+	background-color: #FF9D0020;
+	width: 1180px;
+	height: 265px;
+	border-radius: 14px;
+	margin: 0 auto 45px;
+	padding: 25px 0 33px 50px;
+	letter-spacing: 0.01em;
+	line-height: 2em;
+	font-family: "Noto Sans JP", serif;
+}
+.contents1-2 h3 img{
+	display: block;
+	margin: 60px auto 15px;
+	border: 1.5px solid #921200;
+	border-radius: 6px;
+}
+.contents1-2 figcaption{
+	color:  #921200;
+	font-size: 18px;
+	text-align: center;
+	font-family: "Noto Sans JP", serif;
+}
+.contents1-2 figure img{
+	display: block;
+	margin: 30px auto;
+
+}
+.contents1-2 .kyuyumap{
+	width: 1200px;
+	border:  1.5px solid #921200;
+	border-radius: 6px;
+	margin: 0 auto;
+}
+.notice{
+	display: block;
+	display: flex;
+	background-color: #FF9D0020;
+	border-radius: 6px;
+	width: 1200px;
+	margin: 40px auto 0;
+}
+.noticeflex{
+	flex: none;
+}
+.notice img{
+	display: block;
+	margin: 23px 65px 23px 40px;
+}
+.notice h3{
+	font-size: 32px;
+	margin: 70px 0 50px 0;
+	font-family: "Noto Serif JP", serif;
+	font-weight: 400;
+}
+.notice p{
+	font-size: 18px;
+	line-height: 2em;
+	letter-spacing: 0.05em;
+	font-family: "Noto Sans JP", serif;
+}
+.contents2-1{
+	display: block;
+	display: flex;
+}
+.contents2-1 h2{
+	font-size: 48px;
+	font-family: "Noto Serif JP", serif;
+	font-weight: 400;
+	margin: 70px 0 0 100px;
+}
+.contents2-1 p{	
+	font-size: 18px;
+	margin: 20px 0 0 60px;
+	letter-spacing: 0.05em;
+	line-height: 1.8em;
+	font-family: "Noto Sans JP", serif;
+}
+.sansakuflex{
+	flex: none;
+	width: 640px;
+	background-image: url(img/pc/home_line.png);
+	background-repeat: no-repeat;
+}
+.contents2-2{
+	display: block;
+	display: flex;
+}
+.syukuhakuflex{
+	flex: none;
+	background-image: url(img/pc/home_line.png);
+	background-repeat: no-repeat;
+	background-position: bottom;
+	width: 640px;
+}
+.contents2-2 h2{
+	font-family: "Noto Serif JP", serif;
+	font-weight: 400;
+	font-size: 48px;
+	margin: 50px 0 0 100px; 
+}
+.contents2-2 p{
+	font-size: 18px;
+	margin: 20px 0 0 60px;
+	letter-spacing: 0.05em;
+	line-height: 1.8em;
+	font-family: "Noto Sans JP", serif;
+}
+.contents2-3 img{
+	display: block;
+	margin: 100px auto 20px;
+}
+.contents2-3 .tyusyaku{
+	text-align: center;
+	font-size: 18px;
+	font-family: "Noto Sans JP", serif;
+}
+
+
+/* 親コンテナのスタイル */
+.reviews{
+  width: 1220px;
+  height: 200px; /* 表示する高さ */
+  overflow-y: auto; /* 縦スクロール */
+  margin: 30px auto 0;
+  background-color: #fff;
+  border: 3px solid #d9d9d9;
+  border-radius: 10px;
+}
+
+/* 口コミのリスト */
+.reviews {
+  display: flex;
+  flex-direction: column;
+  padding: 0 10px;
+}
+
+/* 各口コミ */
+.review {
+  padding: 10px;
+  border-bottom: 1px dashed #444;
+
+
+}
+.reviews .review:nth-child(6){
+	border-bottom: none;
+}
+
+/* 口コミの日付と著者 */
+.review-meta {
+  font-size: 14px;
+  border-bottom: 2px solid #000;  /
+  padding-bottom: 4px; 
+  width: 130px;
+  font-family: "Noto Sans JP", serif;
+}
+
+/* 口コミのテキスト */
+.review p {
+	margin: 10px 0 0 0 ;
+  font-size: 20px;
+  font-family: "Noto Sans JP", serif;
+}
+
+/* 最初に表示される3つの口コミ */
+.reviews-container {
+  max-height: 180px; /* 3つ分の高さ */
+  overflow-y: scroll; /* スクロール可能に */
+}
+small{
+	display: block;
+	font-size: 16px;
+	color: #921200;
+	text-align: center;
+	padding: 250px 0 200px;
+
+}
+footer{
+	height: 500px;
+}
+	
+.logo2 img,nav img:hover {
+  transform: scale(1.1); /* 画像を10%大きくする */
+}
+#map,#play,#store,#hotel,#content2,footer{
+	background-color: #fffcef;
+}
+
+
+#play .header2{
+	background-image: url(img/pc/play_top.png);
+	background-repeat: no-repeat;
+}
+#store .header2{
+	background-image: url(img/pc/store_top.png);
+}
+#map .header2{
+	background-image: url(img/pc/play_top.png);
+	background-repeat: no-repeat;
+}
+#map .header2 .mainNav ul{
+	padding: 38px 0 0 0;
+}
+#hotel .header2{
+	background-image: url(img/pc/hotel_top.png);
+	background-repeat: no-repeat;
+}
+.logo2 img{
+	padding: 15px 0 0 15px;
+}
+.header2 .mainNav ul{
+	margin: 33px 0 0 0;
+}
+.header2 .pankuzu ul{
+	padding: 40px 0 40px 100px;
+	font-size: 24px;
+	background-color: #fff;
+	margin: 0;
+}
+.pankuzu a{
+	text-decoration: none;
+}
+.pankuzu a:hover{
+	color: #00f;
+}
+.logo2 h1{
+	font-family: "Noto Serif JP", serif;
+	font-size: 48px;
+	text-shadow: 0 0 8px #000;
+	color: #fff;
+	text-align: center;
+	font-weight: 400;
+	margin: 20px 0 35px 0;
+}
+.subtext p{
+	font-size: 24px;
+	font-family: "Noto Serif JP", serif;
+	font-weight: 400;
+	text-align: center;
+	letter-spacing: 0.2em;
+	line-height: 1.5em;
+	width: 1280px;
+	height: 230px;
+	background-color: #fff;
+}
+.hotelmap h2{
+	font-size: 32px;
+	font-family: "Noto Sans JP", serif;
+	border: #000 2px solid;
+	width: 250px;
+	height: 60px;
+	margin: 100px auto 25px;
+	text-align: center;
+	padding: 8px 0;
+	font-weight: 400;
+}
+.hotelmap img{
+	display: block;
+	margin: 0 auto;
+}
+/* カテゴリセクション */
+
+.category h2 {
+	font-family: "Noto Sans JP", serif;
+	border: 2px solid #000;
+	font-weight: 400;
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+    margin: 40px auto;
+    width: 300px;
+    padding: 10px;
+}
+
+/* チェックボックスのラベル */
+.categories label {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* 非表示にするためのクラス */
+.hotel.hidden {
+    display: none;
+}
+/* ホテルコンテナ（フィルタリングされたホテルを表示する親要素） */
+.hotelscontainer {
+  display: flex;
+  flex-wrap: wrap;  /* コンテンツを折り返す */
+  gap: 30px;  /* 各コンテンツ間の隙間を35pxに設定 */
+  width: 1180px;
+  margin: 0 auto;
+}
+/* 各ホテルのスタイル */
+.hotel {
+  width: 370px; /* 幅320px */
+  height: 220px; /* 高さ220px */
+  display: flex;
+  flex-direction: row;  /* 画像とテキストを横並びにする */
+  gap: 15px;  /* 画像とテキストの間に15pxの隙間 */
+  padding: 10px;  /* 内側の余白 */
+  box-sizing: border-box; /* パディングを含んだサイズ計算 */
+  border-radius: 8px; /* 角を丸める（任意で変更可能） */
+  border: 1px solid #000; /* 境界線（任意で変更可能） */
+  position: relative;
+}
+.hotel-number {
+	position: absolute;
+	top: 10px;
+	left: 10px;
+	width: 28px;
+	height: 28px;
+	border-radius: 15%;
+	background: #7F23A1;
+	color: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-weight: bold;
+	font-size: 14px;
+	z-index: 10;
+}
+/* 地図クリックでホテルを目立たせるハイライト */
+.hotel.highlight {
+	animation: hotel-pop 0.3s ease-out 2;
+}
+/* 選択中のホテルを強調表示 */
+.hotel.selected {
+	border: 2px solid #7F23A1;
+	background-color: #f7eefc;
+}
+@keyframes hotel-pop {
+	0% {
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(1.06);
+	}
+	100% {
+		transform: scale(1);
+	}
+}
+.filter2{
+	width: 1180px;
+	height: 370px;
+	border: 1px solid #000;
+	margin: 20px auto 100px; 
+	text-align: center
+}
+.filter2 h2{
+	font-family: "Noto Sans JP", serif;
+	font-weight: 400;
+	font-size: 32px;
+	text-align: center;
+	margin: 32px 0;
+}
+/* フィルターテキストをクリック可能にする */
+.filter .filter-option {
+    display: inline-block; /* 横並びにする */
+    border: 2px solid #000;
+    background-color: #fff;
+    margin: 10px 20px;     /* 右側にスペース */
+    padding: 5px 20px;      /* パディングを加えてクリックしやすく */
+    font-size: 24px;        /* フォントサイズ */
+    cursor: pointer;       /* ポインターカーソルを表示 */
+    transition: all 0.3s ease; /* スムーズな変化 */
+}
+
+/* ホバー時のスタイル */
+.filter .filter-option:hover {
+    border: 2px solid #719EFF; /* ホバー時の背景色 */
+    background-color: #719EFF;
+    color: #fff;
+}
+
+/* 訪問後のスタイル */
+.filter .filter-option:visited {
+    color: #007bff; /* 訪問後のテキスト色 */
+}
+
+/* 選択状態を強調 */
+.filter .filter-option.selected {
+    border: 2px solid #719EFF; /* ホバー時の背景色 */
+    background-color: #719EFF;
+    color: #fff;
+}
+
+#searchButton{
+	width: 250px;
+	height: 60px;
+	font-family: "Noto Sans JP", serif;
+	font-weight: 400;
+	font-size: 24px;
+	color: #fff;
+	background-color: #719EFF;
+	border-radius: 12px;
+	text-align: center;
+	border: 2px solid #719EFF;
+	margin: 20px auto 10px;
+	display: block;
+}
+#searchButton:hover {
+	background-color: #fff;
+	color: #719EFF;
+	border: 2px solid #719EFF;
+}
+#clearButton{
+	font-family: "Noto Sans JP", serif;
+	font-size: 15px;
+	font-weight: 400;
+	text-decoration: underline;
+	display: block;
+	margin: 0 auto;
+
+}
+#clearButton:hover{
+	color: #808080;
+}
+/* 画像のスタイル */
+.hotel img {
+  width: 200px;  /* 画像の幅を200pxに設定 */
+  height: 200px;  /* 画像の高さを200pxに設定 */
+  object-fit: cover;  /* 画像が枠内に収まるように設定 */
+  border-radius: 8px; /* 画像を丸くする（任意） */
+}
+
+/* テキスト部分のスタイル */
+.hoteltext {
+  flex-direction: column;  /* テキストを縦並びに */
+  justify-content: space-between; /* テキストを上下に均等に配置 */
+  height: 180px;  /* 高さ100%に設定してテキストを全体に広げる */
+  margin: 20px auto;
+  text-align: center;
+}
+
+/* ホテル名のスタイル */
+.hoteltext h3 {
+	font-family:  "Noto Serif JP", serif;
+  	font-size: 20px;  /* フォントサイズ */
+  	margin: 10px auto 20px;  /* 上下にマージンを設定 */
+  	line-height: 1.1em;
+
+}
+#saka a,#tabi a,#kado a,#hishi a,#kana a,#tsuba a,#yama a{
+	margin: 2px auto 30px;
+}
+/* リンクのスタイル */
+.hoteltext a {
+  font-size: 15px;  /* フォントサイズ */
+  color: #fff;  /* リンクの色 */
+  text-decoration: none;  /* 下線を消す */
+  background-color: #4A6B4B;
+  border-radius: 20px;
+  display: block;
+  width: 100px;
+  height: 30px;
+  padding: 3px 0 0 0;
+  margin: 40px auto 20px ;
+}
+#yoro a{
+	font-size: 10px;
+	height: 40px;
+	padding: 7px 0 0 0;
+	line-height: 1.4em;
+}
+
+.hoteltext a:hover {
+  background-color: #fff;  
+  color: #4A6B4B;
+  border: 1px solid #4A6B4B;
+}
+
+/* 電話番号のスタイル */
+.hoteltext p {
+  font-size: 14px;  /* フォントサイズ */
+  margin: 35px 0;  /* 上下にマージン */
+}
+#saka p,#tabi p,#kado p,#hishi p,#kana p,#tsuba p,#yama p{
+	margin: 0;
+}
+
+/* 画面幅1280px以上の場合、1行に3つのホテルを並べる */
+@media (min-width: 1280px) {
+  .hotelscontainer {
+    justify-content: space-between; /* 3つのホテルを均等に配置 */
+  }
+}
+
+
+/* ストアのスタイル */
+.storecontainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 1180px;
+    margin: 0 auto;
+    justify-content: flex-start;
+}
+.store {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #000;
+    display: flex;
+    width: 360px;
+    height: 115px;
+    align-items: flex-start; 
+}
+
+.store img {
+    display: block;
+    width: 50px;
+    height: 50px;
+    margin: 15px 20px 0;
+}
+
+.textbox {
+    padding: 20px 10px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 5px;
+    display: flex;           
+    flex-direction: column;  
+    justify-content: flex-start; 
+    align-self: flex-start; 
+}
+
+.textbox h3 {
+    font-family: "Noto Sans JP", serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.3em;
+}
+
+.fesmainh2{
+	font-family: "Noto Serif JP", serif;
+	font-weight: 400;
+	font-size: 40px;
+	background-image: url(img/pc/omaturiback.png);
+	background-repeat: no-repeat;
+	width: 185px;
+	height: 75px;
+	margin: 80px 0 20px 145px;
+	padding: 10px 0 0 38px;
+	letter-spacing: 0.1em;
+}
+.summer,.winter{
+	display: block;
+	display: flex;
+}
+.festival h3{
+	font-family: "Noto Serif JP", serif;
+	font-weight: 400;
+	font-size: 30px;
+	margin: 0 auto 20px;
+	width: 700px;
+	text-align: center;
+
+}
+.festival p{
+	font-family:
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 1.5em;
+	padding: 17px 0 0 0;
+	letter-spacing: 0.05em;
+}
+.festivalflex{
+	flex: none;
+
+}
+.festival img{
+	margin: 0 80px 30px 90px;
+	padding: 0 0 0 10px;
+}
+.tabletennis h2{
+	background-image: none;
+}
+.tabletennis h3,.syateki h3{
+	font-family:  "Noto Sans JP", serif;
+	font-weight: 400;
+	font-size: 20px;
+	margin: 0 0 0 150px;
+	width:300px; 
+	text-align: left;
+
+}
+.tabletennis h2,.syateki h2{
+	font-family:  "Noto Serif JP", serif;
+	font-weight: 400;
+	font-size: 40px;
+	width: 100px;
+	margin: 0 0 20px 150px;
+}
+.tabletennis,.syateki{
+	display: block;
+	display: flex;
+}
+.flexno{
+	flex: none;
+}
+.tabletennis p,.syateki p{
+	width: 340px;
+	font-family: "Noto Sans JP", serif;
+	font-weight: 400px;
+	font-size: 17px;
+	margin: 10px 0 0 50px;
+}
+.playmap img{
+	display: block;
+	margin: 0 auto;
+}
+.line01{
+	background-image: url(img/pc/play_line.png);
+	width: 1280px;
+	height: 30px;
+	display: block;
+	margin: 40px 0;
+}
+.yaenkouen h2{
+	font-family: "Noto Serif JP", serif;
+	font-weight: 400;
+	font-size: 40px;
+	margin: 0 0 40px 150px;
+}
+.yaenkouen p{
+	font-family: "Noto Sans JP", serif;
+	font-weight: 400;
+	font-size: 16px;
+	padding: 0 0 20px 140px;
+	line-height: 1.3em;
+	letter-spacing: 0.05em;
+}
+.yaenkouen img{
+	display: block;
+	margin: 10px 20px ;
+
+}
+.monkeyimg{
+	display: block;
+	display: flex;
+	width: 1040px;
+	margin: 0 auto;
+}
+.yaenkouen a{
+	display: block;
+	margin: 30px auto 0 ;
+	text-align: center;
+	width: 150px;
+	font-family: "Noto Sans JP", serif;
+	font-size: 20px;
+	font-weight: 400px;
+	color: #00f;
+}
+.yaenkouen a:hover{
+	color: #808080;
+}
+
+
+.googlemap p{
+	font-family: "Noto Sans JP", serif;
+	font-size: 20px;
+	font-weight: 400px;
+	text-align: center;
+	margin: 20px 0;
+}
+.googlemap iframe{
+	display: block;
+	margin: 0 auto;
+}
+/* 表全体の設定 */
+.my-table {
+  width: 1100px;
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+
+/* 左の列の設定 */
+.left-column {
+  width: 250px;
+  height: 100px;
+  border: 1px solid black;
+  font-family: "Noto Sans JP", serif;
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
+  background-color: #FFFBAD;
+}
+
+/* 右の列の設定 */
+.right-column {
+  width: 850px;
+  height: 100px;
+  border: 1px solid black;
+  background-color: #fff;
+  font-family: "Noto Sans JP", serif;
+  font-weight: 400;
+  font-size: 20px;
+  padding: 0 0 0 50px;
+}
+.redtext{
+	font-size: 18px;
+	color: #f00;
+	margin: 10px 0 0 0;
+}
+.train h2,.car h2{
+	width: 340px;
+	margin: 60px auto 50px;
+	font-family:  "Noto Serif JP", serif;
+	font-weight: 400;
+	font-size: 32px;
+	border: 1px solid #000;
+	background-color: #fff;
+	text-align: center;
+	padding: 20px 0;
+}
+.car h3{
+	font-family: "Noto Sans JP", serif;
+	font-weight: 400;
+	font-size: 24px;
+	border: 1px solid #000;
+	border-bottom: none;
+	background-color: #F9C97C;
+	width: 250px;
+	height: 55px;
+	text-align: center;
+	padding: 10px;
+}
+.kantou,.kansai,.nigata{
+	padding: 10px;
+	width: 1100px;
+	margin: 0 auto;
+}
+#map .subtext p{
+	height: 150px;
+}
+
+/* 左の列の設定 */
+.left-column01 {
+  width: 250px;
+  height: 100px;
+  border: 1px solid black;
+  background-color: #FFFBAD;
+  font-family: "Noto Sans JP", serif;
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
+
+}
+.train{
+	margin: 0 auto;
+	width: 1100px;
+}
+/* 中央の列の設定 */
+.center-column01 {
+  width: 540px;
+  height: 100px;
+  border: 1px solid black;
+  font-family: "Noto Sans JP", serif;
+  font-weight: 400;
+  font-size: 20px;
+  background-color: #fff;
+  padding: 0 0 0 50px;
+}
+
+/* 右の列（1マス）の設定 */
+.right-column-single {
+  width: 310px;
+  height: 400px;
+  border: 1px solid black;
+  background-color: #FFFBAD;
+  padding: 0 20px;
+}
+.train h3{
+	font-family: "Noto Sans JP", serif;
+  	font-weight: 400;
+  	font-size: 20px;
+  	text-align: center;
+  	margin: 20px 0 20px 0;
+}	
+.train p{
+	font-family: "Noto Sans JP", serif;
+  	font-weight: 400;
+  	font-size: 16px;
+}

@@ -1,0 +1,620 @@
+@charset "UTF-8";
+
+@media screen and ( max-width:750px )
+{
+
+/* ==================== 全体 ==================== */
+body{
+	width: 100%;
+	overflow-x: hidden;
+}
+.sp-menu-toggle{
+	display: block;
+	position: fixed;
+	top: 10px;
+	right: 10px;
+	width: 44px;
+	height: 44px;
+	background-image: url(img/sp/sp_naviicon.png);
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-color: transparent;
+	border: none;
+	z-index: 999;
+	cursor: pointer;
+	transition: transform 0.3s;
+}
+.sp-menu-toggle:hover{
+	transform: scale(1.1);
+}
+.sp-menu-toggle.sp-toggle-hidden{
+	display: none;
+}
+body.sp-menu-open::after{
+	content: "";
+	position: fixed;
+	inset: 0;
+	background-color: rgba(0,0,0,0.5);
+	z-index: 997;
+}
+#content1,#content2,#play,#map,#store,#hotel{
+	width: 100%;
+}
+
+/* ==================== ヘッダー（トップページ） ==================== */
+.header1{
+	background-image: url(img/sp/sp_topview.png);
+	width: 100%;
+	height: auto;
+	min-height: 500px;
+	background-size: cover;
+	background-position: center;
+}
+.logo{
+	padding: 50px 0 0 0;
+}
+.logo img{
+	width: 60%;
+}
+.logo p{
+	font-size: 18px;
+	padding: 30px 20px;
+	line-height: 1.6em;
+}
+nav ul{
+	margin: 0;
+}
+.mainNav ul{
+	display: none;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 10px 16px;
+	position: fixed;
+	top: 10px;
+	right: 0;
+	background-color: #fff;
+	border: 1px solid #000;
+	border-right: none;
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+	z-index: 998;
+}
+.mainNav ul.sp-nav-open{
+	display: flex;
+}
+.mainNav ul li img{
+	width: 80px;
+}
+.header2 .mainNav ul{
+	margin: 0;
+	padding: 10px 16px;
+}
+#map .header2 .mainNav ul{
+	padding: 10px 16px;
+}
+
+/* ==================== ヘッダー（サブページ共通） ==================== */
+#play .header2,
+#store .header2,
+#map .header2,
+#hotel .header2{
+	background-size: cover;
+	background-position: center;
+	min-height: 480px;
+}
+#play .header2{
+	background-image: url(img/sp/sp_playview.png);
+}
+#store .header2{
+	background-image: url(img/sp/sp_storeview.png);
+}
+#map .header2{
+	background-image: url(img/sp/sp_mapview.png);
+}
+#hotel .header2{
+	background-image: url(img/sp/sp_hotelview.png);
+}
+.logo2 img{
+	padding: 10px 0 0 10px;
+	width: 50px;
+}
+.logo2 h1{
+	font-size: 30px;
+	margin: 15px 0 15px 15px;
+	text-align: left;
+}
+.logo2 p{
+	font-size: 18px;
+	padding: 30px 15px;
+	line-height: 1.6em;
+	text-align: left;
+}
+.header2 .mainNav ul img{
+	width: 70px;
+}
+.pankuzu ul{
+	width: 100%;
+	box-sizing: border-box;
+	background-color: #fff;
+	padding: 12px 15px;
+	font-size: 13px;
+}
+
+/* ==================== トップページ：content1 ==================== */
+.contents1-1{
+	flex-direction: column;
+}
+.contents1-1 img{
+	order: 2;
+	margin: 20px auto 0;
+	width: 90%;
+}
+.contents1-1 .contentbox1{
+	order: 1;
+}
+.contentbox1{
+	margin: 20px auto;
+	padding: 0 20px;
+	text-align: center;
+}
+.contentbox1 h1{
+	font-size: 26px;
+	margin: 0 0 15px 0;
+}
+.contentbox1 p{
+	font-size: 14px;
+	line-height: 1.8em;
+}
+.contents1-2 h2{
+	background-image: url(img/sp/sp_kyuutoumegurinituite.png);
+	background-repeat: no-repeat;
+	background-position: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 70px;
+	font-size: 24px;
+	text-align: center;
+	margin: 30px 0 15px;
+	padding: 0;
+}
+.contents1-2 p{
+	width: 90%;
+	height: auto;
+	font-size: 14px;
+	line-height: 1.9em;
+	margin: 0 auto 20px;
+	padding: 20px;
+}
+.contents1-2 .kyuyumap{
+	width: 90%;
+}
+.contents1-2 h3 img{
+	width: 80%;
+	margin: 30px auto 15px;
+}
+.contents1-2 figure img{
+	content: url(img/sp/sp_onsenmap.png);
+	width: 100%;
+	margin: 15px auto;
+}
+.notice{
+	flex-direction: column;
+	width: 90%;
+	margin: 30px auto 0;
+}
+.notice img{
+	margin: 15px auto;
+	width: 80%;
+}
+.notice h3{
+	font-size: 20px;
+	margin: 0 0 10px 0;
+	text-align: center;
+}
+.notice p{
+	font-size: 14px;
+	line-height: 1.8em;
+	text-align: center;
+	padding: 0 15px 20px;
+}
+
+/* ==================== トップページ：content2 ==================== */
+.contents2-1,.contents2-2{
+	flex-direction: column;
+}
+.contents2-1 img,.contents2-2 img{
+	width: 100%;
+	margin: 0 auto;
+}
+.sansakuflex,.syukuhakuflex{
+	width: 100%;
+	background-image: none;
+}
+.contents2-2 img{
+	order: 2;
+}
+.contents2-2 .syukuhakuflex{
+	order: 1;
+}
+.contents2-1 h2,.contents2-2 h2{
+	font-size: 26px;
+	margin: 20px 0 0 0;
+	text-align: center;
+}
+.contents2-1 p,.contents2-2 p{
+	font-size: 14px;
+	line-height: 1.8em;
+	margin: 15px 0 20px;
+	padding: 0 20px;
+	text-align: center;
+}
+.contents2-3 img{
+	margin: 30px auto 15px;
+	width: 80%;
+}
+.contents2-3 .tyusyaku{
+	font-size: 14px;
+	padding: 0 15px;
+}
+.reviews{
+	width: 90%;
+	height: 220px;
+}
+.review-meta{
+	width: auto;
+}
+.review p{
+	font-size: 14px;
+}
+small{
+	padding: 60px 0 60px;
+	font-size: 13px;
+}
+footer{
+	height: auto;
+	padding: 30px 0;
+}
+
+/* ==================== サブページ共通：subtext ==================== */
+.subtext p{
+	width: 100%;
+	height: auto;
+	font-size: 14px;
+	letter-spacing: 0.05em;
+	line-height: 1.8em;
+	margin: 0 auto;
+	padding: 20px;
+}
+#map .subtext p{
+	height: auto;
+}
+
+/* ==================== ホテルページ／ストアページ：地図・フィルター ==================== */
+.hotelmap h2{
+	width: auto;
+	height: auto;
+	font-size: 20px;
+	margin: 30px auto 15px;
+	padding: 8px 20px;
+	border: none;
+}
+#store .hotelmap img{
+	content: url("img/sp/地図.png");
+}
+.filter2{
+	width: 90%;
+	height: auto;
+	margin: 20px auto 40px;
+	padding: 10px 0 20px;
+}
+.filter2 h2{
+	font-size: 22px;
+	margin: 16px 0;
+}
+.filter .filter-option{
+	margin: 5px;
+	padding: 6px 14px;
+	font-size: 14px;
+}
+#searchButton{
+	width: 80%;
+	max-width: 220px;
+	height: 50px;
+	font-size: 18px;
+	margin: 16px auto 8px;
+}
+#clearButton{
+	font-size: 14px;
+}
+
+/* ==================== ホテルページ：ホテル一覧 ==================== */
+.hotelscontainer{
+	width: 90%;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+}
+.hotel{
+	width: 100%;
+	height: auto;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding: 15px;
+}
+.hotel img{
+	width: 160px;
+	height: 160px;
+}
+.hoteltext{
+	height: auto;
+	width: 100%;
+	margin: 15px auto 0;
+}
+.hoteltext h3{
+	font-size: 18px;
+	margin: 5px auto 15px;
+}
+.hoteltext p{
+	font-size: 14px;
+	margin: 10px 0;
+}
+.hoteltext a{
+	margin: 15px auto 5px;
+}
+#saka a,#tabi a,#kado a,#hishi a,#kana a,#tsuba a,#yama a{
+	margin: 15px auto 5px;
+}
+#saka p,#tabi p,#kado p,#hishi p,#kana p,#tsuba p,#yama p{
+	margin: 10px 0;
+}
+#yoro a{
+	font-size: 12px;
+	height: auto;
+	padding: 8px 0 0 0;
+}
+
+/* ==================== ストアページ：店舗一覧 ==================== */
+.storecontainer{
+	width: 90%;
+	flex-direction: column;
+	align-items: center;
+	gap: 15px;
+}
+.store{
+	width: 100%;
+	height: auto;
+}
+.store img{
+	width: 50px;
+	height: 50px;
+	margin: 15px 15px 0;
+}
+.textbox h3{
+	font-size: 16px;
+}
+.textbox p{
+	font-size: 13px;
+}
+
+/* ==================== 遊び（play.html） ==================== */
+.fesmainh2{
+	background-image: none;
+	width: 100%;
+	height: auto;
+	font-size: 24px;
+	text-align: center;
+	margin: 20px 0 15px;
+	padding: 0 0 10px 0;
+}
+.summer,.winter{
+	flex-direction: column;
+}
+.festival img{
+	margin: 0 auto 15px;
+	padding: 0;
+	width: 90%;
+}
+.summer img{
+	content: url(img/sp/sp_omaturi1.png);
+}
+.winter img{
+	content: url(img/sp/sp_omaturi2.png);
+}
+.festivalflex{
+	width: 100%;
+	padding: 0 15px;
+}
+.festival h3{
+	width: 100%;
+	font-size: 20px;
+	margin: 0 0 10px;
+}
+.festival p{
+	font-size: 14px;
+	line-height: 1.7em;
+	padding: 0 0 20px 0;
+	text-align: center;
+}
+.line01{
+	width: 100%;
+	background-size: cover;
+	margin: 20px 0;
+}
+.tabletennis,.syateki{
+	flex-direction: column;
+}
+.flexno{
+	width: 100%;
+	text-align: center;
+}
+.tabletennis h2,.syateki h2{
+	width: 100%;
+	font-size: 26px;
+	margin: 0 0 10px 0;
+}
+.tabletennis h3,.syateki h3{
+	width: 100%;
+	font-size: 16px;
+	margin: 0 0 10px 0;
+	text-align: center;
+}
+.tabletennis p,.syateki p{
+	width: 100%;
+	font-size: 14px;
+	margin: 10px 0;
+	padding: 0 15px;
+}
+.tabletennis img,.syateki img{
+	width: 90%;
+	margin: 10px auto;
+}
+.playmap img{
+	width: 90%;
+	margin: 10px auto;
+}
+.yaenkouen h2{
+	width: 100%;
+	font-size: 24px;
+	margin: 20px 0 15px;
+	text-align: center;
+}
+.yaenkouen p{
+	font-size: 14px;
+	line-height: 1.8em;
+	padding: 0 15px;
+	text-align: center;
+}
+.yaenkouen img{
+	width: 90%;
+	margin: 10px auto;
+}
+.monkeyimg{
+	width: 100%;
+	flex-direction: column;
+}
+.yaenkouen a{
+	width: 60%;
+	max-width: 180px;
+	font-size: 16px;
+	margin: 20px auto 0;
+}
+
+/* ==================== 地図ページ（map.html） ==================== */
+.googlemap p{
+	font-size: 14px;
+	padding: 0 15px;
+}
+.googlemap iframe{
+	width: 100%;
+	height: 220px;
+}
+.train h2,.car h2{
+	width: 90%;
+	font-size: 20px;
+	margin: 30px auto 20px;
+	padding: 12px 0;
+}
+.car h3{
+	width: 100%;
+	height: auto;
+	font-size: 16px;
+	margin: 0 auto;
+	padding: 10px;
+}
+.kantou,.kansai,.nigata,.train{
+	width: 100%;
+	margin: 0 auto;
+	padding: 10px;
+	overflow-x: auto;
+}
+.my-table{
+	width: 100%;
+	border: none;
+}
+.my-table,.my-table tbody{
+	display: block;
+	width: auto;
+}
+.my-table tr{
+	display: block;
+	width: auto;
+	margin: 0 0 10px;
+}
+.train .my-table tbody{
+	display: flex;
+	flex-direction: column;
+}
+.train .my-table tr{
+	display: contents;
+}
+.my-table td{
+	display: block;
+	width: auto;
+}
+.left-column,.left-column01{
+	height: auto;
+	font-size: 13px;
+	padding: 8px;
+	font-weight: bold;
+	background-color: #FFFBAD;
+	border-bottom: none;
+}
+.left-column{
+	border-bottom: none;
+}
+.right-column{
+	height: auto;
+	font-size: 16px;
+	padding: 8px;
+}
+.center-column01{
+	height: auto;
+	font-size: 13px;
+	padding: 8px;
+	border-bottom: none;
+}
+.right-column-single{
+	height: auto;
+	font-size: 12px;
+	padding: 0 15px 15px 15px;
+	order: 99;
+}
+.right-column-single p{
+	text-align: left;
+}
+.redtext{
+	font-size: 14px;
+}
+.train h3{
+	font-size: 16px;
+}
+.train p{
+	font-size: 13px;
+}
+
+/* ==================== トップへ戻るボタン ==================== */
+body #page-top a{
+	width: 80px;
+	height: 84px;
+	font-size: 0.55rem;
+}
+#page-top img{
+	content: url(img/sp/sp_topicon.png);
+}
+#page-top{
+	right: 8px;
+	bottom: 8px;
+}
+
+}
+
+br.sp-only{ display: none; }
+@media screen and (max-width:750px){
+	br.sp-only{ display: inline; }
+}
+br.pc-only{ display: none; }
